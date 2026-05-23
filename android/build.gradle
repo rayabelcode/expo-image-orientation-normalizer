@@ -4,13 +4,13 @@ plugins {
 }
 
 group = 'expo.modules.imageorientationnormalizer'
-version = '0.9.0'
+version = '0.9.1'
 
 android {
   namespace "expo.modules.imageorientationnormalizer"
   defaultConfig {
     versionCode 1
-    versionName "0.9.0"
+    versionName "0.9.1"
   }
   lintOptions {
     abortOnError false
