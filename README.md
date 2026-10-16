@@ -22,7 +22,7 @@ cd ios && pod install
 
 Requires:
 
-- Expo SDK 50 or newer
+- Expo SDK 50 or newer (tested with Expo SDK 58 / React Native 0.88)
 - React Native 0.73 or newer
 - iOS 16.4+ deployment target
 - Android `minSdkVersion` 24+

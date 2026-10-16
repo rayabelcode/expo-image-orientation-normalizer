@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name           = 'ImageOrientationNormalizer'
-  s.version        = '0.9.1'
+  s.version        = '0.9.2'
   s.summary        = 'Native ingress normalization for gallery-picked images on React Native / Expo.'
   s.description    = 'Decodes via PhotoKit and ImageIO on iOS, BitmapFactory + ExifInterface + Matrix on Android; writes display-oriented JPEG with EXIF Orientation=1.'
   s.author         = 'Ray Abel'
